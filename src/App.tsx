@@ -5,13 +5,9 @@ import {
   Volume2,
   VolumeX,
   Home,
-  Play,
   RotateCcw,
   Award,
   Lock,
-  Search,
-  KeyRound,
-  Footprints,
   LayoutGrid,
   Shield,
   ArrowRight,
@@ -38,6 +34,7 @@ import {
   SecretVaultArt,
   PublicMailboxArt,
 } from './components/StorybookArt';
+import { HomePage } from './components/HomePage';
 import { DraggableCard } from './components/DraggableCard';
 import { FeedbackModal } from './components/FeedbackModal';
 import { ScamBustersGame } from './components/ScamBustersGame';
@@ -123,6 +120,7 @@ export function App() {
       setG4SessionKey((k) => k + 1);
     }
     setActiveModule(mod);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const fireCelebrationConfetti = useCallback((big = false) => {
@@ -365,136 +363,15 @@ export function App() {
       </header>
 
       {/* MAIN STAGE */}
-      <main className="main-stage">
+      <main className={`main-stage ${activeModule === 'hub' ? 'main-stage-hub' : ''}`}>
         <AnimatePresence mode="wait">
-          {/* ================= CLEAN SIMPLE 4-GAME HUB ================= */}
+          {/* ================= BEAUTIFIED HOME PAGE (4 GAMES + SCROLL TO 2 MASCOTS) ================= */}
           {activeModule === 'hub' && (
-            <motion.section
-              key="hub"
-              className="hub-screen hub-simple"
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0 }}
-            >
-              <div className="hub-title-bar">
-                <h1 className="hero-title">{pickText(HUB_COPY.hubTitle, langMode)}</h1>
-                {completedGames.length > 0 && (
-                  <span className="hub-progress-badge">
-                    ⭐ {completedGames.length}/4
-                  </span>
-                )}
-              </div>
-
-              <div className="hub-cards-grid hub-grid-simple">
-                {/* GAME 1 */}
-                <motion.button
-                  type="button"
-                  className="hub-game-card hub-card-g1 hub-clickable"
-                  whileHover={{ y: -4, scale: 1.015 }}
-                  whileTap={{ scale: 0.98 }}
-                  onClick={() => navigateModule('game1')}
-                >
-                  <div className="hub-card-top">
-                    <div className="hub-pill-stack">
-                      <span className="hub-age-pill pill-g1">
-                        <Lock size={14} strokeWidth={2.8} />
-                        {pickText(HUB_COPY.game1Badge, langMode)}
-                      </span>
-                      {completedGames.includes('game1') && (
-                        <span className="hub-done-pill">{pickText(HUB_COPY.completedTag, langMode)}</span>
-                      )}
-                    </div>
-                    <img src="/assets/kapten-siber.png" alt="" className="hub-mascot-thumb" />
-                  </div>
-                  <h2 className="hub-card-title">{pickText(HUB_COPY.game1Title, langMode)}</h2>
-                  <span className="storybook-btn btn-mint btn-lg hub-play-btn">
-                    <Play size={20} fill="currentColor" strokeWidth={2.5} />
-                    <span>{pickText(HUB_COPY.playNow, langMode)}</span>
-                  </span>
-                </motion.button>
-
-                {/* GAME 2 */}
-                <motion.button
-                  type="button"
-                  className="hub-game-card hub-card-g2 hub-clickable"
-                  whileHover={{ y: -4, scale: 1.015 }}
-                  whileTap={{ scale: 0.98 }}
-                  onClick={() => navigateModule('game2')}
-                >
-                  <div className="hub-card-top">
-                    <div className="hub-pill-stack">
-                      <span className="hub-age-pill pill-g2">
-                        <Search size={14} strokeWidth={2.8} />
-                        {pickText(HUB_COPY.game2Badge, langMode)}
-                      </span>
-                      {completedGames.includes('game2') && (
-                        <span className="hub-done-pill">{pickText(HUB_COPY.completedTag, langMode)}</span>
-                      )}
-                    </div>
-                    <img src="/assets/gorgon.png" alt="" className="hub-mascot-thumb" />
-                  </div>
-                  <h2 className="hub-card-title">{pickText(HUB_COPY.game2Title, langMode)}</h2>
-                  <span className="storybook-btn btn-coral btn-lg hub-play-btn">
-                    <Play size={20} fill="currentColor" strokeWidth={2.5} />
-                    <span>{pickText(HUB_COPY.playNow, langMode)}</span>
-                  </span>
-                </motion.button>
-
-                {/* GAME 3 */}
-                <motion.button
-                  type="button"
-                  className="hub-game-card hub-card-g3 hub-clickable"
-                  whileHover={{ y: -4, scale: 1.015 }}
-                  whileTap={{ scale: 0.98 }}
-                  onClick={() => navigateModule('game3')}
-                >
-                  <div className="hub-card-top">
-                    <div className="hub-pill-stack">
-                      <span className="hub-age-pill pill-g3">
-                        <KeyRound size={14} strokeWidth={2.8} />
-                        {pickText(HUB_COPY.game3Badge, langMode)}
-                      </span>
-                      {completedGames.includes('game3') && (
-                        <span className="hub-done-pill">{pickText(HUB_COPY.completedTag, langMode)}</span>
-                      )}
-                    </div>
-                    <img src="/assets/card-password.jpg" alt="" className="hub-circle-thumb" />
-                  </div>
-                  <h2 className="hub-card-title">{pickText(HUB_COPY.game3Title, langMode)}</h2>
-                  <span className="storybook-btn btn-royal btn-lg hub-play-btn">
-                    <Play size={20} fill="currentColor" strokeWidth={2.5} />
-                    <span>{pickText(HUB_COPY.playNow, langMode)}</span>
-                  </span>
-                </motion.button>
-
-                {/* GAME 4 */}
-                <motion.button
-                  type="button"
-                  className="hub-game-card hub-card-g4 hub-clickable"
-                  whileHover={{ y: -4, scale: 1.015 }}
-                  whileTap={{ scale: 0.98 }}
-                  onClick={() => navigateModule('game4')}
-                >
-                  <div className="hub-card-top">
-                    <div className="hub-pill-stack">
-                      <span className="hub-age-pill pill-g4">
-                        <Footprints size={14} strokeWidth={2.8} />
-                        {pickText(HUB_COPY.game4Badge, langMode)}
-                      </span>
-                      {completedGames.includes('game4') && (
-                        <span className="hub-done-pill">{pickText(HUB_COPY.completedTag, langMode)}</span>
-                      )}
-                    </div>
-                    <img src="/assets/game4-cartoon-avatar.jpg" alt="" className="hub-circle-thumb" />
-                  </div>
-                  <h2 className="hub-card-title">{pickText(HUB_COPY.game4Title, langMode)}</h2>
-                  <span className="storybook-btn btn-rainbow btn-lg hub-play-btn">
-                    <Play size={20} fill="currentColor" strokeWidth={2.5} />
-                    <span>{pickText(HUB_COPY.playNow, langMode)}</span>
-                  </span>
-                </motion.button>
-              </div>
-            </motion.section>
+            <HomePage
+              langMode={langMode}
+              completedGames={completedGames}
+              onSelectGame={(g) => navigateModule(g)}
+            />
           )}
 
           {/* ================= GAME 1: LEFT SAFE + TAPIR | CENTER CARD | RIGHT MAILBOX + GORGON ================= */}

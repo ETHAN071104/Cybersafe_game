@@ -91,6 +91,64 @@ export const HUB_COPY = {
     bm: 'Main Semula (Game 1)',
     en: 'Start Again (Game 1)',
   },
+  heroRibbon: {
+    bm: 'Taman Siber Kanak-Kanak',
+    en: 'Kids Cyber Safety Playground',
+  },
+  scrollToMascots: {
+    bm: 'Kenali Maskot Kami!',
+    en: 'Meet Our Mascots!',
+  },
+  mascotsHeading: {
+    bm: 'Kenali Maskot Kami!',
+    en: 'Meet Our Mascots!',
+  },
+  mascotsTagline: {
+    bm: 'Dua watak utama dalam pengembaraan UMCyberSafe!',
+    en: 'The two stars of our UMCyberSafe adventure!',
+  },
+  kaptenRole: {
+    bm: 'Pelindung Siber',
+    en: 'Cyber Guardian',
+  },
+  kaptenBio: {
+    bm: 'Tapir Malaya berani dengan jubah biru! Kapten Siber membantu kanak-kanak menjaga rahsia, mengesan penipu, dan membina kata laluan kebal.',
+    en: 'A brave Malayan Tapir in a royal blue cape! Kapten Siber helps kids guard secrets, spot scams, and build super strong passwords.',
+  },
+  kaptenSpeech: {
+    bm: 'Hai kawan! Saya Kapten Siber! Jom belajar jadi wira internet yang bijak dan selamat!',
+    en: 'Hi friend! I’m Kapten Siber! Let’s become smart, kind, and safe cyber heroes together!',
+  },
+  kaptenTraits: [
+    { bm: '🛡️ Jaga Rahsia', en: '🛡️ Guards Secrets' },
+    { bm: '🔎 Kesan Penipu', en: '🔎 Spots Scams' },
+    { bm: '🏹 Lawan Gorgon', en: '🏹 Defeats Gorgon' },
+  ],
+  gorgonRole: {
+    bm: 'Raksasa Data Nakal',
+    en: 'Sneaky Data Monster',
+  },
+  gorgonBio: {
+    bm: 'Raksasa ungu yang tamak data! Gorgon suka mencuri kata laluan lemah, menipu dengan hadiah percuma palsu, dan mengintai lokasi terbuka.',
+    en: 'A greedy purple data monster! Gorgon loves stealing weak passwords, tricking kids with fake free prizes, and peeking at public locations.',
+  },
+  gorgonSpeech: {
+    bm: 'Hehe! Saya Gorgon! Kalau kata laluan kamu lemah seperti 123456, saya nak pecah masuk!',
+    en: 'Hehe! I’m Gorgon! If your password is weak like 123456, I’m sneaking right in!',
+  },
+  gorgonTraits: [
+    { bm: '🔑 Curi Kata Laluan', en: '🔑 Steals Passwords' },
+    { bm: '🎁 Hadiah Palsu', en: '🎁 Fake Prizes' },
+    { bm: '📍 Intai Lokasi', en: '📍 Peeks Locations' },
+  ],
+  footerBannerText: {
+    bm: 'Siap sedia jadi Juara UMCyberSafe?',
+    en: 'Ready to become a UMCyberSafe Champion?',
+  },
+  startJourneyBtn: {
+    bm: 'Mula Dari Game 1!',
+    en: 'Start From Game 1!',
+  },
 };
 
 /* =========================================================

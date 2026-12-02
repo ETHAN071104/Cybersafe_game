@@ -4053,3 +4053,490 @@ body,
   font-size: 0.96rem;
   box-shadow: 0 4px 0 var(--royal);
 }
+
+
+/* =========================================================
+   BEAUTIFIED HOME PAGE (TOP: 4 GAMES | SCROLL DOWN: 2 MASCOTS)
+   ========================================================= */
+.main-stage-hub {
+  justify-content: flex-start;
+  padding-top: 4px;
+  padding-bottom: 48px;
+}
+
+.hp-wrapper {
+  width: 100%;
+  max-width: 980px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.hp-hero-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+}
+
+/* Warm Storybook Hero Banner with Mini Mascot Bookends */
+.hp-hero-banner {
+  width: 100%;
+  background: linear-gradient(135deg, #FEFCE8 0%, #FFFFFF 50%, #EFF6FF 100%);
+  border: 4px solid var(--royal);
+  border-radius: 28px;
+  padding: 10px 26px;
+  box-shadow: 0 7px 0 var(--royal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.hp-banner-mascot {
+  height: 78px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 6px rgba(30, 58, 138, 0.16));
+  flex-shrink: 0;
+}
+
+.hp-hero-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.hp-hero-ribbon {
+  gap: 8px;
+}
+
+.hp-ribbon-progress {
+  background: var(--royal);
+  color: var(--sunshine);
+  padding: 1px 9px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+}
+
+.hp-hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 4.2vw, 2.75rem);
+  font-weight: 700;
+  color: var(--royal);
+  line-height: 1.08;
+}
+
+/* 2x2 Beautified Game Cards Grid */
+.hp-games-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hp-game-card {
+  position: relative;
+  background: #FFFFFF;
+  border: 4px solid var(--royal);
+  border-radius: 28px;
+  padding: 14px 18px;
+  box-shadow: 0 7px 0 var(--royal);
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: box-shadow 0.16s ease;
+}
+
+.hp-game-card:hover {
+  box-shadow: 0 11px 0 var(--royal), 0 18px 30px rgba(30, 58, 138, 0.12);
+}
+
+.hp-card-g1 {
+  background: linear-gradient(160deg, #ECFDF5 0%, #FFFFFF 54%);
+}
+
+.hp-card-g2 {
+  background: linear-gradient(160deg, #FFF5ED 0%, #FFFFFF 54%);
+}
+
+.hp-card-g3 {
+  background: linear-gradient(160deg, #EFF6FF 0%, #FFFFFF 54%);
+}
+
+.hp-card-g4 {
+  background: linear-gradient(160deg, #F5F3FF 0%, #FFFFFF 54%);
+}
+
+.hp-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hp-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.hp-game-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--royal);
+  background: var(--sunshine);
+  border: 2.5px solid var(--royal);
+  border-radius: 12px;
+  padding: 2px 10px;
+  box-shadow: 0 3px 0 var(--royal);
+  flex-shrink: 0;
+}
+
+.hp-card-body {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.hp-art-sticker {
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  border: 3.5px solid var(--royal);
+  background: var(--cream);
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 5px 0 var(--royal);
+  transform: rotate(-2deg);
+  transition: transform 0.2s ease;
+}
+
+.hp-art-sticker.art-wide {
+  width: 106px;
+}
+
+.hp-game-card:hover .hp-art-sticker {
+  transform: rotate(2deg) scale(1.04);
+}
+
+.hp-art-sticker img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hp-card-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.38rem, 2.3vw, 1.72rem);
+  font-weight: 700;
+  color: var(--royal);
+  line-height: 1.15;
+}
+
+.hp-play-cta {
+  width: 100%;
+  padding: 11px 20px;
+}
+
+/* Scroll Cue Pill */
+.hp-scroll-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--sunshine);
+  color: var(--royal);
+  border: 3px solid var(--royal);
+  border-radius: 999px;
+  padding: 8px 22px;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  box-shadow: 0 5px 0 var(--royal);
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.hp-scroll-cue:hover {
+  filter: brightness(1.03);
+}
+
+/* =========================================================
+   SCROLL-DOWN MASCOTS SHOWCASE SECTION
+   ========================================================= */
+.hp-mascots-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding-top: 12px;
+  scroll-margin-top: 24px;
+}
+
+.hp-section-divider {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.divider-line {
+  flex: 1;
+  height: 3.5px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(30, 58, 138, 0.25) 0 10px,
+    transparent 10px 18px
+  );
+  border-radius: 999px;
+}
+
+.divider-star {
+  background: #FFFFFF;
+  border: 3px solid var(--royal);
+  border-radius: 999px;
+  padding: 4px 16px;
+  font-size: 1.05rem;
+  box-shadow: 0 3px 0 var(--royal);
+}
+
+.hp-mascots-header {
+  text-align: center;
+}
+
+.hp-mascots-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.8vw, 2.45rem);
+  font-weight: 700;
+  color: var(--royal);
+}
+
+.hp-mascots-sub {
+  margin: 4px 0 0;
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--royal-bright);
+}
+
+.hp-mascots-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.hp-mascot-profile {
+  background: #FFFFFF;
+  border: 4px solid var(--royal);
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 9px 0 var(--royal);
+  display: flex;
+  flex-direction: column;
+}
+
+.hp-profile-stage {
+  position: relative;
+  padding: 20px 20px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 3.5px solid var(--royal);
+}
+
+.stage-hero {
+  background: radial-gradient(circle at 50% 60%, #FEF9C3 0%, #DBEAFE 70%);
+}
+
+.stage-villain {
+  background: radial-gradient(circle at 50% 60%, #FFEDD5 0%, #EDE9FE 70%);
+}
+
+.hp-role-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 5px 15px;
+  border-radius: 999px;
+  border: 2.5px solid var(--royal);
+  box-shadow: 0 3px 0 var(--royal);
+}
+
+.role-hero {
+  background: var(--royal);
+  color: var(--sunshine);
+}
+
+.role-villain {
+  background: var(--purple-gorgon);
+  color: #FFFFFF;
+}
+
+.hp-profile-img {
+  height: 168px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 12px rgba(30, 58, 138, 0.2));
+}
+
+.hp-profile-content {
+  padding: 18px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.hp-profile-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hp-profile-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--royal);
+}
+
+.hp-voice-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--sunshine);
+  color: var(--royal);
+  border: 2.5px solid var(--royal);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--royal);
+}
+
+.hp-voice-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--royal);
+}
+
+.hp-profile-quote {
+  border: 2.5px solid var(--royal);
+  border-radius: 18px;
+  padding: 10px 14px;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--royal);
+  line-height: 1.35;
+}
+
+.quote-hero {
+  background: var(--sunshine-soft);
+}
+
+.quote-villain {
+  background: var(--coral-soft);
+}
+
+.hp-profile-bio {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  flex: 1;
+}
+
+.hp-trait-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.hp-trait-chip {
+  font-family: var(--font-display);
+  font-size: 0.79rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 2.5px solid var(--royal);
+}
+
+.trait-hero {
+  background: var(--mint-soft);
+  color: var(--royal);
+}
+
+.trait-villain {
+  background: var(--purple-soft);
+  color: var(--purple-gorgon);
+}
+
+/* Bottom Storybook CTA Banner */
+.hp-bottom-cta-banner {
+  width: 100%;
+  background: linear-gradient(135deg, #FEFCE8 0%, #ECFDF5 100%);
+  border: 4px solid var(--royal);
+  border-radius: 28px;
+  padding: 18px 26px;
+  box-shadow: 0 7px 0 var(--royal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hp-bottom-cta-text {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--royal);
+}
+
+.hp-cta-trophy {
+  color: var(--coral);
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .hp-banner-mascot {
+    display: none;
+  }
+
+  .hp-games-grid,
+  .hp-mascots-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hp-bottom-cta-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
